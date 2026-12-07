@@ -1,0 +1,685 @@
+{
+  "date": "2026-12-07",
+  "market": "ALL",
+  "total_scanned": 555,
+  "n_pass": 37,
+  "passes": [
+    {
+      "market": "US",
+      "ticker": "TROW",
+      "name": "T. Rowe Price Group, Inc.",
+      "moat_tag": "none",
+      "dhandho_score": 100.0,
+      "fcf_yield": 9.4,
+      "debt_equity": 0.08,
+      "roic": 18.02,
+      "pe": 10.56,
+      "earnings_yield": 12.04,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "LULU",
+      "name": "lululemon athletica inc.",
+      "moat_tag": "none",
+      "dhandho_score": 100.0,
+      "fcf_yield": 9.67,
+      "debt_equity": 0.43,
+      "roic": 35.2,
+      "pe": 8.44,
+      "earnings_yield": 18.26,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "HIG",
+      "name": "The Hartford Insurance Group, I",
+      "moat_tag": "none",
+      "dhandho_score": 99.7,
+      "fcf_yield": 20.53,
+      "debt_equity": 0.23,
+      "roic": 17.02,
+      "pe": 9.0,
+      "earnings_yield": 13.72,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "WRB",
+      "name": "W.R. Berkley Corporation",
+      "moat_tag": "narrow",
+      "dhandho_score": 99.6,
+      "fcf_yield": 8.73,
+      "debt_equity": 0.32,
+      "roic": 15.17,
+      "pe": 16.26,
+      "earnings_yield": 8.16,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "ACGL",
+      "name": "Arch Capital Group Ltd.",
+      "moat_tag": "none",
+      "dhandho_score": 99.6,
+      "fcf_yield": 11.37,
+      "debt_equity": 0.18,
+      "roic": 15.52,
+      "pe": 8.61,
+      "earnings_yield": 14.73,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "TRV",
+      "name": "The Travelers Companies, Inc.",
+      "moat_tag": "none",
+      "dhandho_score": 99.0,
+      "fcf_yield": 18.93,
+      "debt_equity": 0.3,
+      "roic": 15.4,
+      "pe": 10.72,
+      "earnings_yield": 9.43,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "INTU",
+      "name": "Intuit Inc.",
+      "moat_tag": "wide",
+      "dhandho_score": 98.8,
+      "fcf_yield": 9.49,
+      "debt_equity": 0.41,
+      "roic": 18.59,
+      "pe": 15.75,
+      "earnings_yield": 8.32,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "ALL",
+      "name": "Allstate Corporation (The)",
+      "moat_tag": "none",
+      "dhandho_score": 98.3,
+      "fcf_yield": 13.37,
+      "debt_equity": 0.26,
+      "roic": 29.66,
+      "pe": 6.06,
+      "earnings_yield": 19.56,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "TTD",
+      "name": "The Trade Desk, Inc.",
+      "moat_tag": "none",
+      "dhandho_score": 98.1,
+      "fcf_yield": 11.42,
+      "debt_equity": 0.23,
+      "roic": 18.74,
+      "pe": 22.01,
+      "earnings_yield": 9.8,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "DECK",
+      "name": "Deckers Outdoor Corporation",
+      "moat_tag": "none",
+      "dhandho_score": 97.4,
+      "fcf_yield": 7.61,
+      "debt_equity": 0.22,
+      "roic": 42.0,
+      "pe": 10.64,
+      "earnings_yield": 13.22,
+      "downside_score": 98.5,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "CTSH",
+      "name": "Cognizant Technology Solutions ",
+      "moat_tag": "none",
+      "dhandho_score": 96.3,
+      "fcf_yield": 7.05,
+      "debt_equity": 0.14,
+      "roic": 17.82,
+      "pe": 12.05,
+      "earnings_yield": 11.68,
+      "downside_score": 96.4,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "KR",
+      "ticker": "005930",
+      "name": "삼성전자",
+      "moat_tag": "wide",
+      "dhandho_score": 95.8,
+      "fcf_yield": 11.01,
+      "debt_equity": 0.04,
+      "roic": 8.9,
+      "pe": 24.25,
+      "earnings_yield": 5.72,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🏰해자"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "PGR",
+      "name": "Progressive Corporation (The)",
+      "moat_tag": "none",
+      "dhandho_score": 94.9,
+      "fcf_yield": 9.83,
+      "debt_equity": 0.28,
+      "roic": 30.78,
+      "pe": 11.54,
+      "earnings_yield": 10.44,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "CINF",
+      "name": "Cincinnati Financial Corporatio",
+      "moat_tag": "none",
+      "dhandho_score": 94.0,
+      "fcf_yield": 8.31,
+      "debt_equity": 0.05,
+      "roic": 14.33,
+      "pe": 11.07,
+      "earnings_yield": 10.66,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "NEM",
+      "name": "Newmont Corporation",
+      "moat_tag": "none",
+      "dhandho_score": 93.9,
+      "fcf_yield": 7.7,
+      "debt_equity": 0.16,
+      "roic": 23.45,
+      "pe": 13.27,
+      "earnings_yield": 9.99,
+      "downside_score": 98.9,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "KR",
+      "ticker": "035250",
+      "name": "강원랜드",
+      "moat_tag": "wide",
+      "dhandho_score": 92.4,
+      "fcf_yield": 6.23,
+      "debt_equity": 0.01,
+      "roic": 7.8,
+      "pe": 8.47,
+      "earnings_yield": 20.03,
+      "downside_score": 93.4,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "AIG",
+      "name": "American International Group, I",
+      "moat_tag": "none",
+      "dhandho_score": 92.1,
+      "fcf_yield": 18.14,
+      "debt_equity": 0.25,
+      "roic": 6.71,
+      "pe": 13.09,
+      "earnings_yield": 10.64,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "CTVA",
+      "name": "Corteva, Inc.",
+      "moat_tag": "none",
+      "dhandho_score": 92.1,
+      "fcf_yield": 51.63,
+      "debt_equity": 0.13,
+      "roic": 5.52,
+      "pe": 6.28,
+      "earnings_yield": 26.01,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "AIZ",
+      "name": "Assurant, Inc.",
+      "moat_tag": "none",
+      "dhandho_score": 92.0,
+      "fcf_yield": 16.33,
+      "debt_equity": 0.38,
+      "roic": 11.71,
+      "pe": 14.9,
+      "earnings_yield": 7.66,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "L",
+      "name": "Loews Corporation",
+      "moat_tag": "none",
+      "dhandho_score": 92.0,
+      "fcf_yield": 9.05,
+      "debt_equity": 0.48,
+      "roic": 7.63,
+      "pe": 15.1,
+      "earnings_yield": 10.73,
+      "downside_score": 96.7,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "moat_tag": "none",
+      "dhandho_score": 91.5,
+      "fcf_yield": 9.64,
+      "debt_equity": 0.01,
+      "roic": 65.72,
+      "pe": 6.53,
+      "earnings_yield": 11.73,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "OXY",
+      "name": "Occidental Petroleum Corporatio",
+      "moat_tag": "none",
+      "dhandho_score": 90.5,
+      "fcf_yield": 9.0,
+      "debt_equity": 0.45,
+      "roic": 6.64,
+      "pe": 12.15,
+      "earnings_yield": 5.72,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "KR",
+      "ticker": "271560",
+      "name": "오리온",
+      "moat_tag": "wide",
+      "dhandho_score": 87.6,
+      "fcf_yield": 4.53,
+      "debt_equity": 0.04,
+      "roic": 11.64,
+      "pe": 12.01,
+      "earnings_yield": 15.18,
+      "downside_score": 87.0,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "JP",
+      "ticker": "2914.T",
+      "name": "JAPAN TOBACCO INC",
+      "moat_tag": "wide",
+      "dhandho_score": 87.4,
+      "fcf_yield": 4.65,
+      "debt_equity": 0.46,
+      "roic": 12.81,
+      "pe": 18.1,
+      "earnings_yield": 8.04,
+      "downside_score": 87.5,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "VLO",
+      "name": "Valero Energy Corporation",
+      "moat_tag": "none",
+      "dhandho_score": 86.5,
+      "fcf_yield": 12.66,
+      "debt_equity": 0.46,
+      "roic": 8.19,
+      "pe": 8.11,
+      "earnings_yield": 3.44,
+      "downside_score": 100.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "NVR",
+      "name": "NVR, Inc.",
+      "moat_tag": "none",
+      "dhandho_score": 83.4,
+      "fcf_yield": 4.71,
+      "debt_equity": 0.29,
+      "roic": 29.63,
+      "pe": 15.67,
+      "earnings_yield": 11.93,
+      "downside_score": 87.7,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "KR",
+      "ticker": "033780",
+      "name": "KT&G",
+      "moat_tag": "wide",
+      "dhandho_score": 82.0,
+      "fcf_yield": 3.56,
+      "debt_equity": 0.22,
+      "roic": 10.92,
+      "pe": 15.83,
+      "earnings_yield": 8.77,
+      "downside_score": 83.3,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "EG",
+      "name": "Everest Group, Ltd.",
+      "moat_tag": "none",
+      "dhandho_score": 82.0,
+      "fcf_yield": 10.52,
+      "debt_equity": 0.23,
+      "roic": 8.45,
+      "pe": 8.7,
+      "earnings_yield": 13.62,
+      "downside_score": 70.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "INCY",
+      "name": "Incyte Corporation",
+      "moat_tag": "none",
+      "dhandho_score": 80.7,
+      "fcf_yield": 5.24,
+      "debt_equity": 0.01,
+      "roic": 25.48,
+      "pe": 61.41,
+      "earnings_yield": 8.05,
+      "downside_score": 89.7,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "PHM",
+      "name": "PulteGroup, Inc.",
+      "moat_tag": "none",
+      "dhandho_score": 79.6,
+      "fcf_yield": 3.58,
+      "debt_equity": 0.19,
+      "roic": 15.19,
+      "pe": 13.69,
+      "earnings_yield": 11.82,
+      "downside_score": 83.4,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "moat_tag": "none",
+      "dhandho_score": 74.1,
+      "fcf_yield": 3.53,
+      "debt_equity": 0.04,
+      "roic": 55.84,
+      "pe": 9.78,
+      "earnings_yield": 12.72,
+      "downside_score": 83.2,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "COF",
+      "name": "Capital One Financial Corporati",
+      "moat_tag": "none",
+      "dhandho_score": 73.1,
+      "fcf_yield": 24.54,
+      "debt_equity": 0.48,
+      "roic": 7.33,
+      "pe": 11.06,
+      "earnings_yield": 13.37,
+      "downside_score": 70.0,
+      "flags": [
+        "💰현금흐름",
+        "🛡️저부채",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "KR",
+      "ticker": "035420",
+      "name": "NAVER",
+      "moat_tag": "wide",
+      "dhandho_score": 69.3,
+      "fcf_yield": 1.64,
+      "debt_equity": 0.18,
+      "roic": 6.54,
+      "pe": 13.06,
+      "earnings_yield": 11.33,
+      "downside_score": 76.2,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "moat_tag": "wide",
+      "dhandho_score": 69.2,
+      "fcf_yield": 2.96,
+      "debt_equity": 0.24,
+      "roic": 67.54,
+      "pe": 14.91,
+      "earnings_yield": 4.31,
+      "downside_score": 81.1,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "WDC",
+      "name": "Western Digital Corporation",
+      "moat_tag": "none",
+      "dhandho_score": 60.9,
+      "fcf_yield": 2.31,
+      "debt_equity": 0.1,
+      "roic": 80.23,
+      "pe": 11.1,
+      "earnings_yield": 8.55,
+      "downside_score": 78.7,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "moat_tag": "none",
+      "dhandho_score": 60.3,
+      "fcf_yield": -0.03,
+      "debt_equity": 0.36,
+      "roic": 27.3,
+      "pe": 14.71,
+      "earnings_yield": 4.74,
+      "downside_score": 70.0,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    },
+    {
+      "market": "US",
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "moat_tag": "wide",
+      "dhandho_score": 60.2,
+      "fcf_yield": -0.03,
+      "debt_equity": 0.36,
+      "roic": 27.3,
+      "pe": 14.9,
+      "earnings_yield": 4.68,
+      "downside_score": 70.0,
+      "flags": [
+        "🛡️저부채",
+        "🏰해자",
+        "🎯저평가"
+      ]
+    }
+  ]
+}
