@@ -39,6 +39,11 @@ jobs:
     steps:
       - name: 저장소 체크아웃
         uses: actions/checkout@v7
+        with:
+          # HF Space push needs full history so git can prove hf/main is an ancestor of HEAD.
+          # Default fetch-depth: 1 is a shallow clone and makes `git push hf HEAD:main` fail
+          # with non-fast-forward even when GitHub main is strictly ahead of the Space.
+          fetch-depth: 0
 
       - name: 파이썬 설정
         uses: actions/setup-python@v6
